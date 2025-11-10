@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joosheart - Photographie professionelle</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=Savate:ital,wght@0,200..900;1,200..900&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=Savate:ital,wght@0,200..900;1,200..900&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    
+    <style>
+        .property-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(0,0,0,0.7), rgba(0,0,0,0.3));
+        }
+</style>
+</head>
+<body class="font-sans antialiased bg-white">
+    <!-- Navigation -->
+    <nav class="bg-[#E2E9C0] shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-center items-center h-16">
+                <div class="flex">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i class="fa-solid fa-camera" style="color: #1E0F1C;"></i>
+                        <span class="ml-2 text-xl font-bold text-[#1E0F1C] " style="font-family: Stack Sans Notch;">JoosHeart</span>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </nav>
+    <section class="relative h-screen flex items-center justify-center text-center text-white">
+  <!-- Vidéo en arrière-plan -->
+  <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+    <source src="./Into.mp4" type="video/mp4">
+    Votre navigateur ne supporte pas la vidéo.
+  </video>
+
+  <!-- Superposition sombre pour lisibilité -->
+  <div class="absolute inset-0 bg-black opacity-50"></div>
+
+  <!-- Contenu -->
+  <div class="relative z-10 px-4">
+    <h1 class="text-4xl md:text-6xl font-bold mb-4">Immortalisez chaque instant</h1>
+    <p class="text-lg md:text-xl mb-8">Découvrez notre passion pour la photographie</p>
+    <a href="#portfolio" class="bg-[#E1A624] hover:bg-[#a86e35] text-white font-semibold py-3 px-8 rounded-full transition duration-300">
+      Voir la galerie
+    </a>
+  </div>
+</section>
+
+
+    <!-- Properties Section -->
+    <div id="properties" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 bg-white">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-extrabold text-[#1E0F1C] sm:text-4xl" style="font-family: Stack Sans Notch ;">
+                JoosHeart
+            </h2>
+            <p class="mt-3 max-w-2xl mx-auto text-xl text-black sm:mt-4" style="font-family: dancing script;">
+                Là où chaque image raconte une histoire.
+            </p>
+        </div>
+    </div>
+
+    <!-- Categories Navigation -->
+        <section class="mb-8">
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <button class="category-btn bg-[#E2E9C0] text-white px-6 py-3 rounded-lg hover:bg-gray-300 transition-colors" data-category="decoration">
+                    Portfolio
+                </button>
+                <button class="category-btn bg-[#E2E9C0] text-gray-800 px-6 py-3 rounded-lg hover:bg-gray-300 transition-colors" data-category="chaises">
+                    Behind the scenes
+                </button>
+                <button class="category-btn bg-[#E2E9C0] text-gray-800 px-6 py-3 rounded-lg hover:bg-gray-300 transition-colors" data-category="couverts">
+                    Courts métrage
+                </button>
+                <button class="category-btn bg-[#E2E9C0] text-gray-800 px-6 py-3 rounded-lg hover:bg-gray-300 transition-colors" data-category="tables">
+                    Reservations
+                </button>
+            </div>
+        </section>
+</body>
+</html>
